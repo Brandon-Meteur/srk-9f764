@@ -40,6 +40,17 @@
 }
 
 @layer components {
+    .photography-page-wrapper {
+        @apply -mx-6 sm:-mx-12;
+    }
+
+    body:has(.photography-page-wrapper) {
+        @apply bg-black;
+    }
+
+    body:has(.photography-page-wrapper) > div {
+        background-image: none;
+    }
     .markdown {
         > * {
             @apply my-4;
